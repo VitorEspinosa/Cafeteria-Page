@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="./img/logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <title>Cafeteria</title>
+</head>
+
+<body>
+    <div class="caixa-video">
+        <video src="./videos/coffe.mp4" loop muted autoplay></video>
+        <div class="mascara"></div>
+    </div>
+
+    <header>
+        <section>
+            <a href="#">
+                <img src="./img/logo.png" alt="logo" href="#" class="logo">
+            </a>
+
+            <nav>
+                <a href="#caixa-principal">Home</a>
+                <a href="#caixa-sobre">Sobre</a>
+                <a href="#" onclick="mostrarModal()">Endereço</a>
+            </nav>
+
+        </section>
+    </header>
+
+
+    <section class="caixa-principal" id="caixa-principal">
+        <div>
+            <h3 class="">Code com o <span>Melhor café</span> da Região</h3>
+            <p>Descubra o sabor perfeito para acompanhar suas linhas de código.
+                Na nossa cafeteria, você encontra cafés especiais, ambiente aconchegante
+                e inspiração para transformar ideias em grandes projetos.</p>
+            <a class="botao-link" href="https://www.mcdonalds.com.br/cardapio/mccafe" target="_blank">Pague o seu agora</a>
+        </div>
+    </section>
+
+
+    <section class="caixa-sobre" id="caixa-sobre">
+        <h2 class="titulo"> <span>Sobre</span> Nós</h2>
+        <div class="sobre-container">
+            <div class="sobre-imagem">
+                <img src="./img/about-img.avif">
+            </div>
+
+            <div class="sobre-texto">
+                <h3>O que faz nosso café especial</h3>
+                <p>Trabalhamos com grãos selecionados de alta qualidade, torrados cuidadosamente
+                    para preservar o aroma e destacar sabores únicos em cada xícara.
+                    Nosso preparo artesanal garante um café sempre fresco, encorpado e cheio de personalidade.</p>
+                <p>Além do sabor especial, oferecemos um ambiente confortável e inspirador,
+                    ideal para estudar, trabalhar ou aproveitar bons momentos com amigos.
+                    Aqui, cada detalhe foi pensado para transformar sua experiência em algo memorável.</p>
+                <a class="botao-link" href="#">Saiba Mais</a>
+            </div>
+        </div>
+    </section>
+
+    <div class="modal">
+        <h3 class="titulo"><span>Nosso</span> Endereço</h3>
+
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d29634.604907090565!2d-49.63003207930574!3d-21.806346627697355!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94be467589002709%3A0x54c03e662abc324e!2sCafel%C3%A2ndia%2C%20SP%2C%2016500-000!5e0!3m2!1spt-BR!2sbr!4v1778243967364!5m2!1spt-BR!2sbr"
+            width="500" height="400" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+
+    <div class="mascara-modal" onclick="esconderModal()"></div>
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
